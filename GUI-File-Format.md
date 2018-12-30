@@ -1,5 +1,16 @@
 - [Overview](#overview)
 - [Common Properties](#common-properties)
+  * [id](#id)
+  * [name](#name)
+  * [width, height](#width-height)
+  * [xpos, ypos](#xpos-ypos)
+  * [active](#active)
+  * [fontnumber](#fontnumber)
+  * [attribs](#attribs)
+  * [assoc](#assoc)
+  * [colorf, colorb](#colorf-colorb)
+  * [texturenumber](#texturenumber)
+  * [commonattribs](#commonattribs)
 - [Gadget-specific Properties](#gadget-specific-properties)
   * [Header](#header)
   * [Button](#button-1)
@@ -213,6 +224,10 @@ The following flags have been discovered so far:
 
 #### Button
 
+The following attributes apply to non-staged buttons.
+That is, buttons that either don't have a "stages" property
+or have "stages" set to 0.
+
 Value | Meaning
 ------|--------
 1     | Display text label, aligned left
@@ -221,14 +236,25 @@ Value | Meaning
 64    | Behave as a toggle button
 256   | Behave as a cycling button
 
+By default, buttons do not display a label.
+Either flag 1 or 2 must be set for a label to appear.
+Staged buttons ignore flag 1 and 2 and always display a label,
+aligned left.
+
 When behaving as a radio button,
 the button emits its event when the mouse is pressed down.
 The button remains pressed down
 until another button in the same "assoc" group is pressed.
+If the button is clicked while already pressed down,
+it emits its event again and remains pressed down.
 
 When behaving as a toggle button,
 the button emits its event when the mouse is released.
-The button remains pressed down until the button clicked again.
+The button remains pressed down
+until another button in the same "assoc" group is pressed
+or the button is clicked again.
+If the button is clicked while already pressed down,
+it emits its event again and becomes unpressed.
 
 When behaving as a cycling button,
 the button emits its event when the mouse is pressed down.
@@ -236,6 +262,7 @@ The button immediately cycles to the next image in the sequence
 without displaying a "pressed" image.
 Repeatedly clicking the button will cycle it through
 the images in its animation sequence.
+This behavior is similar to, but subtly different from, a staged button.
 
 Flags that relate to the same thing seem to be mutually exclusive.
 When both flags 1 and 2 are both set, flag 1 takes precedence.
@@ -416,8 +443,20 @@ you'll get the wrong frame.
 
 ##### stages
 
-The number of stages a button possesses.
-For example, a On/Off button would have 2 stages.
+The number of stages a button has.
+
+A setting of 0 means that the button does not have stages
+and is the same as omitting the property entirely.
+
+A setting of 1 actually means that the button has two stages,
+an "off" stage and an "on" stage.
+The behavior is equivalent to a setting of 2,
+but the TA game data supplies a different set of button images
+that are more suited for an on/off toggle button.
+
+A setting of 2 or more means that the button has that many stages.
+These stages are all "on" stages, in contrast to the behavior when set to 1.
+TA supplies default button sprites for up to 4 stages.
 
 ##### text
 
