@@ -784,4 +784,4 @@ The content of this page is originally based on the GUI format description
 written by Dark Rain.
 You can find a copy of the original here:
 
-h
+http://visualta.tauniverse.com/Downloads/TA_GUI.txt
