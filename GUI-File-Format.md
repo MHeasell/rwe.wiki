@@ -205,9 +205,49 @@ it will use the default TA font again.
 
 ### attribs
 
-There's only one use for it, that I've stumbled upon. For 
-scrollbars, the value for vertical one has to be 2 and 1 for 
-horizontal scrollbars.
+Stores various flags for the gadget.
+
+Attribs appears to be a bitfield that can combine multiple flags.
+The effect of each flag depends on the type of the gadget.
+The following flags have been discovered so far:
+
+#### Button
+
+Value | Meaning
+------|--------
+1     | Display text label, aligned left
+2     | Display text label, aligned center
+16    | Behave as a radio button
+64    | Behave as a toggle button
+256   | Behave as a cycling button
+
+When behaving as a radio button,
+the button emits its event when the mouse is pressed down.
+The button remains pressed down
+until another button in the same "assoc" group is pressed.
+
+When behaving as a toggle button,
+the button emits its event when the mouse is released.
+The button remains pressed down until the button clicked again.
+
+When behaving as a cycling button,
+the button emits its event when the mouse is pressed down.
+The button immediately cycles to the next image in the sequence
+without displaying a "pressed" image.
+Repeatedly clicking the button will cycle it through
+the images in its animation sequence.
+
+Flags that relate to the same thing seem to be mutually exclusive.
+When both flags 1 and 2 are both set, flag 1 takes precedence.
+When flags 16 and 64 are both set, flag 16 takes precedence
+(flag 256 untested).
+
+#### Scroll Bar
+
+Value | Meaning
+------|--------
+1     | Behave as a horizontal scroll bar
+2     | Behave as a vertical scroll bar
 
 
 ### assoc
