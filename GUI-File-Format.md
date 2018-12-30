@@ -133,7 +133,7 @@ or a screenshot of your saved game on the load game dialog.
 Most of these gadget types need other optional fields or have
 extra possibilites. We'll discuss that later in this text.
 
-### Name
+### name
 
 The name is used for two things:
 
