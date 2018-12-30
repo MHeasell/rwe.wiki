@@ -397,6 +397,11 @@ and revision. It doesnt matter.
 
 ### Button
 
+In addition to the button-specific properties listed here,
+the common property "attribs" has a significant effect
+on the appearance and behavior of the button.
+Refer to the documentation of the "attribs" property for more info.
+
 #### Properties
 
 ##### status
