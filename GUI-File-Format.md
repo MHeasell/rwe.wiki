@@ -2,14 +2,14 @@
 - [Common Properties](#common-properties)
 - [Gadget-specific Properties](#gadget-specific-properties)
   * [Header](#header)
-  * [Button](#button-2)
+  * [Button](#button-1)
   * [List Box](#list-box)
   * [Text Field](#text-field)
-  * [Scroll Bar](#scroll-bar-2)
+  * [Scroll Bar](#scroll-bar-1)
   * [Label](#label)
   * [Surface](#surface)
   * [Font Definition](#font-definition)
-  * [Picture Box](#picture-box-id-12)
+  * [Picture Box](#picture-box)
 - [Credits](#credits)
 
 ## Overview
