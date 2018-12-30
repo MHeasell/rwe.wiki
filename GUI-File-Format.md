@@ -1,5 +1,3 @@
-## Table of Contents
-
 - [Overview](#overview)
 - [Common Properties](#common-properties)
 - [Gadget-specific Properties](#gadget-specific-properties)
