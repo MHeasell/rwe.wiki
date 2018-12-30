@@ -1,3 +1,21 @@
+## Table of Contents
+
+- [Overview](#overview)
+- [Common Properties](#common-properties)
+- [Gadget-specific Properties](#gadget-specific-properties)
+  * [Header](#header)
+  * [Button](#button)
+  * [List Box](#list-box)
+  * [Text Field](#text-field)
+  * [Scroll Bar](#scroll-bar)
+  * [Label](#label)
+  * [Surface](#surface)
+  * [Font Definition](#font-definition)
+  * [Picture Box](#picture-box-id-12)
+- [Credits](#credits)
+
+## Overview
+
 GUI files define the components and layout of a screen or menu.
 For example, the main menu screen, in-game unit orders panel,
 and many other panels and dialogs are all defined using GUI files.
@@ -248,7 +266,7 @@ they're there and they should be visible. Things like buttons or
 labels. This is because TA checks for gadgets with some 
 specific Event name and make them invisible under some circumstances.
 
-### Headers
+### Header
 
 The header is the first gadget in an interface that I spoke of
 earlier. The special tags are :
@@ -339,7 +357,7 @@ and revision. It doesnt matter.
 	}
 ```
 
-### Buttons (ID 1)
+### Button
 
 #### Properties
 
@@ -447,7 +465,7 @@ unlike setting active to 0.
 Note that the text is aligned in the middle for simple buttons
 and it's aligned to the right for multiple stages buttons.
 
-### Listbox (ID 2):
+### List Box
 
 No gadget-specific properties.
 
@@ -477,7 +495,7 @@ No gadget-specific properties.
 	}
 ```
 
-### Text Field (ID 3)
+### Text Field
 
 Pretty simple gadget, just indicate its size and position.
 
@@ -514,7 +532,7 @@ The maximum number of character in the textbox.
 	}
 ```
 
-### Scrollbar (ID 4)
+### Scroll Bar
 
 Whether it's a vertical or horizontal scrollbar is decided by
 the width and height. One with say a width of 16 and a height of 184
@@ -610,7 +628,7 @@ associate.
 	}
 ```
 
-### Labels (ID 5)
+### Label
 
 Labels are used to display text, you can place them anywhere
 inside the interface and make them say whatever you want to.
@@ -658,7 +676,7 @@ work, just give the name of the target button as the link value.
 	}
 ```
 
-### Blank Surfaces (ID 6)
+### Surface
 
 As I mentioned earlier, blank surfaces, are dynamic picture box.
 They're used in TA mainly to display the Mini map, as a preview 
@@ -676,7 +694,7 @@ on button and such to be visible on the Blank Surface.
 If hotornot = 1 then it's visible, if it's equal to 0 
 then the focus rectangle is invisible.            
 
-#### Example
+#### Examples
 
 ```
 [GADGET2]
@@ -703,7 +721,7 @@ then the focus rectangle is invisible.
 	}
 ```
 
-### Fonts (ID 7)
+### Font Definition
 
 This sets the default font for labels for the whole interface.
 Sadly, I havent been able to change the font color or size yet,
@@ -746,7 +764,7 @@ the files SMLFONT.FNT becomes filename=SMLFONT; .
 	}
 ```
 
-### Picture Box (ID 12)
+### Picture Box
 
 This allow you to display a picture of a GAF sequence. As usual, 
 the name correspond to the sequence in the gaf file that you
