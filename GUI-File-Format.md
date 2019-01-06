@@ -279,28 +279,21 @@ Value | Meaning
 
 ### assoc
 
-I did a lot of searching to find this one and I'm sure I'm only
-scratching the surface. 
+Associates gadgets together into a group.
+Gadgets will receive messages from other gadgets in the same group
+which they may react to in some way.
+The following interactions have been discovered.
 
-What it does is very simple, it associates gadgets together into a group.
-For 90% of the gadgets I've seen so far,
-the value of assoc doesnt change anything.
-It gets activated only when it's used with gadgets that are
-what we'll call "assoc aware".
-So far, I have found only two such gadgets that
-can communicate with each other -- the scrollbar and the listbox.
+- If a scrollbar and a listbox are in the same group,
+  they will synchronize their scroll positions.
+  When the listbox is scrolled the scrollbar knob will change position,
+  and when the srollbar buttons are pressed the listbox will scroll.
+  If a scrollbar is in the same group as another scrollbar
+  they will also become synchronized.
 
-When associated together, the listbox will tell the scrollbar how many
-item it has, what length the knob should have etc. The scrollbar on
-ther other hand, will tell the listbox when to scroll up or down the
-list as the user moves it around.
-
-Useless side effect: when 2 scrollbar have the same assoc number,
-using the arrows to make the knob move
-will result in making the knob on the 
-other scrollbar move. 
-
-I'm sure there's more to it, but I cant seem to figure it out.
+- A button that is set to behave as a radio button
+  will become unpressed whenever another button in the same group
+  is pressed down.
 
 ### colorf, colorb
 
