@@ -20,6 +20,14 @@ https://www.tauniverse.com/forum/showthread.php?t=44477
 | ID | :man_shrugging: |
 | Name | :man_shrugging: |
 | RenderType | :wrench: |
+| RenderType 0 - Lasers | :heavy_check_mark: |
+| RenderType 1 - 3D Model 180 | :wrench: |
+| RenderType 2 - Mindgun | :x: |
+| RenderType 3 - 3D Model 90 | :wrench: |
+| RenderType 4 - Sprite | :heavy_check_mark: |
+| RenderType 5 - Flamethrower | :heavy_check_mark: |
+| RenderType 6 - 3D Model | :wrench: |
+| RenderType 7 - Lightning | :heavy_check_mark: |
 | LineOfSight | :heavy_check_mark: |
 | Ballistic | :heavy_check_mark: |
 | Dropped | :x: |
