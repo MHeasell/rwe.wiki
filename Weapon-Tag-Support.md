@@ -27,7 +27,7 @@ https://www.tauniverse.com/forum/showthread.php?t=44477
 | RenderType 4 - Sprite | :heavy_check_mark: |
 | RenderType 5 - Flamethrower | :heavy_check_mark: |
 | RenderType 6 - 3D Model | :wrench: |
-| RenderType 7 - Lightning | :x: |
+| RenderType 7 - Lightning | :wrench: |
 | LineOfSight | :heavy_check_mark: |
 | Ballistic | :heavy_check_mark: |
 | Dropped | :x: |
