@@ -1,6 +1,6 @@
 ## UI
 
-## In-Game Renderer
+## In-Game Graphics
 
 ### Terrain
 
@@ -55,12 +55,28 @@
 
 ## Sound
 
-- :heavy_check_mark: ability to play sounds
+- :heavy_check_mark: unit selection sound
+- :heavy_check_mark: unit ack sound
+- :heavy_check_mark: weapon firing sound
+- :heavy_check_mark: weapon impact sound
 - :heavy_check_mark: limit volume when multiple sounds are playing
-- :x: positional sound
+- :x: positional-based sound attenuation
 - :x: music
 
+## Chat and Notifications
+
+- :x: player chat
+- :x: unit ACKs
+- :x: unit under attack notification
+- :x: commander under attack notification
+
 ## Networking
+
+- :heavy_check_mark: ability to play a network game
+- :heavy_check_mark: mechanism to keep players roughly in sync
+- :x: pause game
+- :x: handling of dropped players
+  - currently game just freezes with no way to continue
 
 ## Simulation
 
