@@ -246,6 +246,7 @@ See also [[Weapon Tag Support]]
 - :heavy_check_mark: unguided line-of-sight weapons
 - :heavy_check_mark: ballistic weapons
 - :wrench: splash damage
+  - no edge effectiveness support yet
 - :x: guided weapons
 - :x: two-phase weapons
 - :x: interceptable weapons / interceptor weapons
