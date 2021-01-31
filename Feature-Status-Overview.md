@@ -13,6 +13,8 @@
 - :heavy_check_mark: main menu
 - :heavy_check_mark: single player menu
 - :heavy_check_mark: skirmish menu
+- :wrench: map selection dialog
+  - working but some known issues
 - :x: campaign menu
 - :man_shrugging: options menu
   - handled by RWE launcher
