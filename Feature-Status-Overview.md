@@ -208,11 +208,12 @@ See also [[COB Scripting Support]]
 ### Pathfinding
 
 - :heavy_check_mark: async unit pathfinder
-- :heavy_check_mark: movement class restrictions
+- :wrench: movement class restrictions
   - :heavy_check_mark: footprint size
   - :heavy_check_mark: max slope
   - :heavy_check_mark: min water depth
-  - :heavy_heavy_check_mark: max water depth
+  - :heavy_check_mark: max water depth
+  - :x: bad slope
 - :wrench: correct basic handling of multiple unit pathing
   - moving units currently considered obstacles
 
