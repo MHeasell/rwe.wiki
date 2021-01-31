@@ -83,6 +83,11 @@
   - :x: hovered unit info for build menu
   - :x: hovered feature info
 
+### Misc. UI
+- :heavy_check_mark: left-click interface mode
+- :heavy_check_mark: right-click interface mode
+- :heavy_check_mark: animated cursors
+
 ## Sound
 
 - :heavy_check_mark: unit selection sound
