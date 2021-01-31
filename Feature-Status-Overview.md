@@ -178,7 +178,7 @@ See [[Unit Tag Support]]
   - :heavy_check_mark: build assist order
   - :heavy_check_mark: guard order
     - unit stay close to guarded units and assist building
-      but will not fire back at attackers
+      but will not repair or fire back at attackers
   - :x: reclaim order
   - :x: capture order
   - :x: resurrect order
