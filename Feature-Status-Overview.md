@@ -122,6 +122,7 @@ and we would like to scrap this and replace with a client/server model.
   - "commander dies: game ends" is the hard-coded condition
   - no "victory" or "defeat" text display
 - :x: pausing
+- :x: respect game settings
 
 ## Debug Features
 
@@ -240,3 +241,16 @@ See also [[Weapon Tag Support]]
 - :x: meteor showers
 - :x: gravity
 - :x: wind influence
+
+## Multiplayer
+
+- :heavy_check_mark: public internet multiplayer rooms
+  - via RWE launcher
+- :x: direct connect multiplayer
+- :x: LAN play
+- :wrench: mod management
+  - extremely early prototype incorporated in RWE launcher
+
+## Misc. Features
+
+- :x: game recording and replay
