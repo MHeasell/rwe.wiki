@@ -155,7 +155,7 @@ See [[Unit Tag Support]]
 
 ### Unit Control
 
-- orders
+- :wrench: orders
   - :wrench: move order
     - :heavy_check_mark: single unit move order
     - :wrench: multi-unit move order
