@@ -11,8 +11,13 @@
 
 - :wrench: GUI file support
 - :heavy_check_mark: main menu
+- :heavy_check_mark: single player menu
 - :heavy_check_mark: skirmish menu
 - :x: campaign menu
+- :man_shrugging: options menu
+  - handled by RWE launcher
+- :man_shrugging: multi player menu
+  - handled by RWE launcher
 - :x: post-game results screen
 
 ## In-Game Graphics
