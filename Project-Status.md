@@ -1,5 +1,3 @@
-## UI
-
 ## In-Game Graphics
 
 ### Terrain
@@ -9,6 +7,8 @@
 
 ### Units
 - :heavy_check_mark: unit model rendering
+- :heavy_check_mark: team colors
+- :x: animated textures
 - :heavy_check_mark: unit shadows
 - :wrench: unit shading
   - flat shading only (when enabled), no Gouraud shading
@@ -47,7 +47,8 @@
   - buttons don't enable or disable depending on the unit
 - :wrench: "bottom bar"
   - :wrench: hovered / selected unit status
-    - :heavy_check_mark: health bar
+    - :heavy_check_mark: team color badge
+    - :heavy_check_mark: unit name + health bar
     - :heavy_check_mark: energy and metal production and consumption
     - :x: current orders
   - :x: hovered unit info for build menu
@@ -74,24 +75,79 @@
 
 - :heavy_check_mark: ability to play a network game
 - :heavy_check_mark: mechanism to keep players roughly in sync
-- :x: pause game
 - :x: handling of dropped players
   - currently game just freezes with no way to continue
 
+## Game Management
+
+- :wrench: victory conditions
+  - "commander dies: game ends" is the hard-coded condition
+  - no "victory" or "defeat" text display
+- :x: pausing
+
+## Debug Features
+
+- :heavy_check_mark: spawn units
+- :heavy_check_mark: cob script static variable inspection
+- :heavy_check_mark: overlays
+  - pathfinding
+  - collision
+- :x: control other player
+
 ## Simulation
 
-### Unit Behaviour
+### Unit Control
+
+- orders
+  - :wrench: move order
+    - :heavy_check_mark: single unit move order
+    - :wrench: multi-unit move order
+      - units currently all ordered to go to same spot
+  - :heavy_check_mark: attack unit order
+  - :heavy_check_mark: attack ground order
+  - :heavy_check_mark: build order
+  - :heavy_check_mark: build assist order
+  - :x: reclaim order
+  - :x: capture order
+  - :x: resurrect order
+- :heavy_check_mark: factory build queue
+- :wrench: standing fire orders
+  - :heavy_check_mark: hold fire
+  - :heavy_check_mark: fire at will
+  - :x: return fire
+- :x: standing move orders
+  - units effectively always hold position
 
 ### Economy
 
+- :heavy_check_mark: energy and metal production
+- :heavy_check_mark: metal extraction
+- :heavy_check_mark: building consumes resources
+- :x: resource "refund" / in-progress building decay
+- :x: weapons consuming resources to fire
+- :x: storage buildings increase capacity
+
 ### Scripting
+
+- :heavy_check_mark: basic COB script support
 
 ### Pathfinding
 
+- :heavy_check_mark: async unit pathfinder
+
 ### Opponent AI
+
+- :x: basic AI
+- :x: utilize build weights and limits
 
 ### Fog of War
 
+- :x: basic fog of war
+- :x: radar
+- :x: radar jamming
+- :x: sonar
+- :x: sonar jamming
+
 ### Weapons
 
-
+- :=
