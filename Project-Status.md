@@ -1,6 +1,6 @@
 ## UI
 
-## Renderer
+## In-Game Renderer
 
 ### Terrain
 
