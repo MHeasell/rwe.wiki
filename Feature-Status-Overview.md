@@ -76,7 +76,7 @@
 ### "Chrome" UI
 - :wrench: minimap
   - :heavy_check_mark: show units
-  - :heavy_check_mark: show projectiles
+  - :x: show projectiles
 - :heavy_check_mark: "top bar" resource indicators
 - :heavy_check_mark: build menu
 - :wrench: orders menu
