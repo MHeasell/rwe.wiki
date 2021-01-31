@@ -1,3 +1,8 @@
+This page describes the current status of feature support within the engine.
+
+See also [[Roadmap]] for an overview of what is being worked on.
+The [Projects](https://github.com/MHeasell/rwe/projects) section also contains more details the current development tasks.
+
 ## Legend
 
 | Symbol | Meaning |
