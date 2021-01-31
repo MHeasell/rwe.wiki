@@ -214,6 +214,7 @@ See also [[Feature Tag Support]]
 ### Fog of War
 
 - :x: basic fog of war
+- :x: unmapped terrain
 - :x: radar
 - :x: radar jamming
 - :x: sonar
