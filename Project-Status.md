@@ -23,10 +23,16 @@
   - rendering features is **very slow** and will be unacceptably slow for maps with lots of features
 
 ### Effects
-- :heavy_check_mark: explosions
+- :heavy_check_mark: weapon impact explosion
 - :heavy_check_mark: weapon smoke
+- :wrench: nanolathe effect
+  - placeholder effect (green line), no particle system yet
 - :x: wind influence on smoke
-- :x: "white flash" effect on weapon shoot
+- :x: "white flash" effect
+- :x: `explode` calls from script
+  - bitmap explosions, shatter, flying debris, etc.
+- :x: `emit-sfx` calls from script
+  - smoke, wakes, thrusters, etc.
 
 ### In-World UI
 - :heavy_check_mark: health bars
@@ -39,6 +45,13 @@
 - :heavy_check_mark: build menu
 - :wrench: orders menu
   - buttons don't enable or disable depending on the unit
+- :wrench: "bottom bar"
+  - :wrench: hovered / selected unit status
+    - :heavy_check_mark: health bar
+    - :heavy_check_mark: energy and metal production and consumption
+    - :x: current orders
+  - :x: hovered unit info for build menu
+  - :x: hovered feature info
 
 ## Sound
 
@@ -48,8 +61,6 @@
 - :x: music
 
 ## Networking
-
-
 
 ## Simulation
 
