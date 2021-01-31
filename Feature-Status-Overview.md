@@ -91,10 +91,11 @@
   - :x: hovered unit info for build menu
   - :x: hovered feature info
 
-### Misc. UI
+## Misc. UI
 - :heavy_check_mark: left-click interface mode
 - :heavy_check_mark: right-click interface mode
 - :heavy_check_mark: animated cursors
+- :x: unit group assignment and recall
 
 ## Sound
 
@@ -161,6 +162,7 @@ See [[Unit Tag Support]]
     - :heavy_check_mark: single unit move order
     - :wrench: multi-unit move order
       - units currently all ordered to go to same spot
+  - :heavy_check_mark: 
   - :heavy_check_mark: attack unit order
   - :heavy_check_mark: attack ground order
   - :heavy_check_mark: build order
