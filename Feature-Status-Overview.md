@@ -99,6 +99,8 @@ The [Projects](https://github.com/MHeasell/rwe/projects) section also contains m
     - :x: current orders
   - :x: hovered unit info for build menu
   - :x: hovered feature info
+- :x: score tab (hold space)
+- :x: in-game options menus (press tab)
 
 ## Misc. UI
 - :heavy_check_mark: left-click interface mode
