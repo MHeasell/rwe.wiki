@@ -176,9 +176,13 @@ See [[Unit Tag Support]]
   - :heavy_check_mark: attack ground order
   - :heavy_check_mark: build order
   - :heavy_check_mark: build assist order
+  - :heavy_check_mark: guard order
+    - unit stay close to guarded units and assist building
+      but will not fire back at attackers
   - :x: reclaim order
   - :x: capture order
   - :x: resurrect order
+  - :x: patrol order
   - :x: command-fire (d-gun) order
   - :x: self-destruct order
 - :heavy_check_mark: factory build queue
@@ -190,6 +194,7 @@ See [[Unit Tag Support]]
   - units effectively always hold position
 - :x: cloaking
 - :x: transport loading / unloading
+- :x: air repair pad repair
 
 ### Features
 
