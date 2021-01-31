@@ -169,6 +169,16 @@ See [[Unit Tag Support]]
 - :x: standing move orders
   - units effectively always hold position
 
+### Features
+
+See also [[Feature Tag Support]]
+
+- :heavy_check_mark: movement blocking features
+- :heavy_check_mark: non-blocking features
+- :x: destructible features
+- :x: burning features
+- :x: reclaiming features
+
 ### Economy
 
 - :heavy_check_mark: energy and metal production
