@@ -57,6 +57,7 @@
 
 ### Effects
 - :heavy_check_mark: weapon impact explosion
+- :heavy_check_mark: unit death explosion
 - :heavy_check_mark: weapon smoke
 - :wrench: nanolathe effect
   - placeholder effect (green line), no particle system yet
@@ -244,6 +245,7 @@ See also [[Weapon Tag Support]]
 
 - :heavy_check_mark: unguided line-of-sight weapons
 - :heavy_check_mark: ballistic weapons
+- :wrench: splash damage
 - :x: guided weapons
 - :x: two-phase weapons
 - :x: interceptable weapons / interceptor weapons
