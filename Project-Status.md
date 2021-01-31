@@ -22,6 +22,15 @@
 - :x: performance optimizations
   - rendering features is **very slow** and will be unacceptably slow for maps with lots of features
 
+### Weapons
+- :heavy_check_mark: lasers
+- :heavy_check_mark: sprite-based projectiles
+- :wrench: model-based projectiles
+  - known issues with orientation of some projectiles
+- :wrench: lightning
+  - placeholder effect similar to laser
+- :x: mindgun
+
 ### Effects
 - :heavy_check_mark: weapon impact explosion
 - :heavy_check_mark: weapon smoke
@@ -40,7 +49,9 @@
   - just crude green lines for now, no cursor graphics or animation
 
 ### "Chrome" UI
-- :heavy_check_mark: minimap
+- :wrench: minimap
+  - :heavy_check_mark: show units
+  - :heavy_check_mark: show projectiles
 - :heavy_check_mark: "top bar" resource indicators
 - :heavy_check_mark: build menu
 - :wrench: orders menu
@@ -110,6 +121,7 @@
   - :x: reclaim order
   - :x: capture order
   - :x: resurrect order
+  - :x: command-fire (d-gun) order
 - :heavy_check_mark: factory build queue
 - :wrench: standing fire orders
   - :heavy_check_mark: hold fire
@@ -126,6 +138,7 @@
 - :x: resource "refund" / in-progress building decay
 - :x: weapons consuming resources to fire
 - :x: storage buildings increase capacity
+- :x: reclaiming
 
 ### Scripting
 
@@ -134,6 +147,8 @@
 ### Pathfinding
 
 - :heavy_check_mark: async unit pathfinder
+- :wrench: correct basic handling of multiple unit pathing
+  - moving units currently considered obstacles
 
 ### Opponent AI
 
@@ -150,4 +165,10 @@
 
 ### Weapons
 
-- :=
+See also [[Weapon Tag Support]]
+
+- :heavy_check_mark: unguided line-of-sight weapons
+- :heavy_check_mark: ballistic weapons
+- :x: guided wea:heavy_check_mark: pons
+- :x: two-phase weapons
+- :x: interceptable weapons / interceptor weapons
