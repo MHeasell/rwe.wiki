@@ -1,3 +1,20 @@
+## Legend
+
+| Symbol | Meaning |
+| ------ | ------- |
+| :heavy_check_mark: | Supported |
+| :wrench: | Partially Supported |
+| :x: | Not Supported |
+| :man_shrugging: | Irrelevant |
+
+## Menus
+
+- :wrench: GUI file support
+- :heavy_check_mark: main menu
+- :heavy_check_mark: skirmish menu
+- :x: campaign menu
+- :x: post-game results screen
+
 ## In-Game Graphics
 
 ### Terrain
@@ -42,6 +59,7 @@
   - bitmap explosions, shatter, flying debris, etc.
 - :x: `emit-sfx` calls from script
   - smoke, wakes, thrusters, etc.
+- :x: screen shake
 
 ### In-World UI
 - :heavy_check_mark: health bars
@@ -111,6 +129,17 @@ and we would like to scrap this and replace with a client/server model.
 
 ## Simulation
 
+### Unit Attributes
+
+See [[Unit Tag Support]]
+
+- :heavy_check_mark: tanks
+- :heavy_check_mark: kbots
+- :x: ships
+- :x: subs
+- :x: aircraft
+- :x: hovercraft
+
 ### Unit Control
 
 - orders
@@ -126,6 +155,7 @@ and we would like to scrap this and replace with a client/server model.
   - :x: capture order
   - :x: resurrect order
   - :x: command-fire (d-gun) order
+  - :x: self-destruct order
 - :heavy_check_mark: factory build queue
 - :wrench: standing fire orders
   - :heavy_check_mark: hold fire
@@ -143,6 +173,8 @@ and we would like to scrap this and replace with a client/server model.
 - :x: weapons consuming resources to fire
 - :x: storage buildings increase capacity
 - :x: reclaiming
+- :x: wind
+- :x: tidal
 
 ### Scripting
 
@@ -151,6 +183,11 @@ and we would like to scrap this and replace with a client/server model.
 ### Pathfinding
 
 - :heavy_check_mark: async unit pathfinder
+- :heavy_check_mark: movement class restrictions
+  - :heavy_check_mark: footprint size
+  - :heavy_check_mark: max slope
+  - :heavy_check_mark: min water depth
+  - :heavy_heavy_check_mark: max water depth
 - :wrench: correct basic handling of multiple unit pathing
   - moving units currently considered obstacles
 
@@ -167,12 +204,23 @@ and we would like to scrap this and replace with a client/server model.
 - :x: sonar
 - :x: sonar jamming
 
+### Misc. Gameplay
+
+- :x: unit corpses
+
 ### Weapons
 
 See also [[Weapon Tag Support]]
 
 - :heavy_check_mark: unguided line-of-sight weapons
 - :heavy_check_mark: ballistic weapons
-- :x: guided wea:heavy_check_mark: pons
+- :x: guided weapons
 - :x: two-phase weapons
 - :x: interceptable weapons / interceptor weapons
+- :x: kamikaze weapons (crawling bombs)
+
+### Environmental Effects
+
+- :x: meteor showers
+- :x: gravity
+- :x: wind influence
