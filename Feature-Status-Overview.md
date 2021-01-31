@@ -254,6 +254,8 @@ See also [[COB Scripting Support]]
 ### Misc. Gameplay
 
 - :x: unit corpses
+- :wrench: teams
+  - some support internally for fixed teams
 
 ### Weapons
 
