@@ -89,6 +89,10 @@
 - :x: handling of dropped players
   - currently game just freezes with no way to continue
 
+Note: network architecture currently p2p based.
+This has not worked well for network performance / lag
+and we would like to scrap this and replace with a client/server model.
+
 ## Game Management
 
 - :wrench: victory conditions
