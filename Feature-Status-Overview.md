@@ -7,7 +7,7 @@
 | :x: | Not Supported |
 | :man_shrugging: | Irrelevant |
 
-## Menus
+## Pre/Post Game Menus
 
 - :wrench: GUI file support
 - :heavy_check_mark: main menu
