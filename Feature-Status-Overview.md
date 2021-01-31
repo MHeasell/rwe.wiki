@@ -188,6 +188,8 @@ See [[Unit Tag Support]]
   - :x: return fire
 - :x: standing move orders
   - units effectively always hold position
+- :x: cloaking
+- :x: transport loading / unloading
 
 ### Features
 
