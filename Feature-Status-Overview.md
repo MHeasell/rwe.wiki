@@ -201,6 +201,8 @@ See also [[Feature Tag Support]]
 
 ### Scripting
 
+See also [[COB Scripting Support]]
+
 - :heavy_check_mark: basic COB script support
 
 ### Pathfinding
