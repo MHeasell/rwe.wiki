@@ -1,4 +1,4 @@
-Roadmap for RWE was initially indicated with humorous working titles.
+Roadmap for RWE was initially indicated with humorous working titles. This page lists these titles along with their status and objective.
 
 See also [[Feature Status Overview]] for an overview of what is currently supported.
 
