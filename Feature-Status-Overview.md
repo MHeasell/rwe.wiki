@@ -15,6 +15,9 @@
 - :heavy_check_mark: skirmish menu
 - :wrench: map selection dialog
   - working but some known issues
+- :wrench: loading screen
+  - sort of implemented internally but never actually appears,
+    as RWE loads everything on the main thread which freezes rendering
 - :x: campaign menu
 - :man_shrugging: options menu
   - handled by RWE launcher
