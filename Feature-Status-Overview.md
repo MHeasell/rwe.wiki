@@ -72,6 +72,7 @@
 - :heavy_check_mark: health bars
 - :wrench: waypoint indicators
   - just crude green lines for now, no cursor graphics or animation
+  - :heavy_check_mark: building rectangles
 
 ### "Chrome" UI
 - :wrench: minimap
