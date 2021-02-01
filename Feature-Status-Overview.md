@@ -165,6 +165,7 @@ See [[Unit Tag Support]]
 - :x: subs
 - :x: aircraft
 - :x: hovercraft
+- :x: veterancy bonus
 
 ### Unit Control
 
