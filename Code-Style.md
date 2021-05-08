@@ -1,7 +1,8 @@
 ## C++
 
 In general RWE is written in a "modern C++" style
-and looks to borrow ideas and patterns from Rust as much as possible.
+and looks to borrow ideas and patterns from Rust as much as possible
+(the author is a big Rust fan).
 
 ### Formatting
 
