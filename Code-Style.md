@@ -7,6 +7,15 @@ and looks to borrow ideas and patterns from Rust as much as possible.
 
 Use the provided clang-format rules to format code.
 
+### Casing Conventions
+
+RWE uses camelCase variable and function names, with a lower case first letter.
+
+RWE uses CamelCase names for types and constants, with an upper case first letter.
+
+Some existing classes in RWE use a `_` prefix for private member variables.
+In general however this is not encouraged.
+
 ### Inheritance / Polymorphism
 
 Do not use inheritance.
@@ -64,7 +73,7 @@ error handling logic based around returning `rwe::Result` values.
 
 ### Constructors
 
-Do not do any non-trivial work on constructors.
+Do not do any non-trivial work in constructors.
 
 If you require a convenient way to create an instance of a class or struct
 that does non-trivial work, or worse, could error out,
