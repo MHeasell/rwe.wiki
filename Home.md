@@ -13,3 +13,6 @@ This wiki contains documentation about the feature completeness of RWE.
 
 ## File Format Documentation
 * [[GUI File Format]]
+
+## Developing RWE
+* [[Code Style]]
