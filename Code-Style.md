@@ -86,6 +86,15 @@ If the function could error out, have it return a `rwe::Result`
 (or throw `std::runtime_error` with the expectation that one day, perhaps in the far future,
 we will come back and use `rwe::Result` instead).
 
+### Misc.
+
+Prefer plain functions as much as possible.
+
+Existing RWE code uses an object-oriented style in places.
+In particular lots of code lives in "XxxService" type classes.
+Ideally however the interesting logic should live in plain old functions,
+which can be unit tested and then called from inside these classes' methods.
+
 ## TypeScript
 
 ### Formatting
