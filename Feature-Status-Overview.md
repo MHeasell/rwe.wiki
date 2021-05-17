@@ -49,7 +49,7 @@ The [Projects](https://github.com/MHeasell/rwe/projects) section also contains m
 
 ### Features
 - :heavy_check_mark: sprite-based features
-- :x: model-based features
+- :heavy_check_mark: model-based features
 - :x: animated features
 - :x: performance optimizations
   - rendering features is **very slow** and will be unacceptably slow for maps with lots of features
