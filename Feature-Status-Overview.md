@@ -80,8 +80,9 @@ The [Projects](https://github.com/MHeasell/rwe/projects) section also contains m
 ### In-World UI
 - :heavy_check_mark: health bars
 - :wrench: waypoint indicators
-  - just crude green lines for now, no cursor graphics or animation
+  - ✔️ cursor graphics (thanks Skirmisher!)
   - :heavy_check_mark: building rectangles
+  - 🔧 waypoint lines (just crude green lines for now)
 
 ### "Chrome" UI
 - :wrench: minimap
