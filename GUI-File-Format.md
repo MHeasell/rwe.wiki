@@ -31,10 +31,10 @@ and many other panels and dialogs are all defined using GUI files.
 
 Each gui file represents a particular screen or panel.
 It can be the full screen or just a small part of it.
-We'll call a gui file as as whole an interface.
+We'll call a gui file as a whole an interface.
 
 Each interface is made up of a collection of elements called gadgets.
-A gadget is analagous to a widget or control in other frameworks.
+A gadget is analogous to a widget or control in other frameworks.
 It can be anything from a button to a scroll bar.
 
 Here's an example of a simple gui file containing two gadgets:
@@ -112,7 +112,7 @@ Common properties are properties that are common to all types of gadget.
 This means that each gadget has all of these properties.
 However, some types of gadget may ignore some common properties.
 
-Gadget-specific properties are properties that are unqiue to that type of gadget.
+Gadget-specific properties are properties that are unique to that type of gadget.
 
 ## Common Properties
 
@@ -126,7 +126,7 @@ value | meaning
 1     | Button
 2     | List Box
 3     | Text Field
-4     | Sroll Bar
+4     | Scroll Bar
 5     | Text Label
 6     | Surface
 7     | Font Definition
@@ -142,7 +142,7 @@ For example, it's used to display the minimap on the map selection dialog,
 or a screenshot of your saved game on the load game dialog.
 
 Most of these gadget types need other optional fields or have
-extra possibilites. We'll discuss that later in this text.
+extra possibilities. We'll discuss that later in this text.
 
 ### name
 
@@ -165,7 +165,7 @@ This is why the buttons in MAINMENU.GUI, which represent the
 main menu that appear when you open TA, use a button graphic 
 even though there's no corresponding entry in the gaf file.
 
-For a button to actualy do something, it has to be linked to an
+For a button to actually do something, it has to be linked to an
 event that's often hard coded. In MAINMENU.GUI you can see several
 button gadgets, one named INTRO, Credits, MULTI, SINGLE and EXIT.
 These 5 words are hard-coded variable names for this menu. You cannot
@@ -181,7 +181,7 @@ but it wont have any impact on the game.
 
 The event HELPTEXT appears to work in every GUI.
 When used as the name for a label,
-the label will dispay info about the gadget your cursor is on.
+the label will display info about the gadget your cursor is on.
 It seems that the info is hard-coded sadly, so you can't
 add new ones.
 This has not been well-researched,
@@ -199,7 +199,7 @@ Defines the x and y coordinates of the gadget.
 For the first gadget, if the x, y coordinates
 would mean that the interface goes off the screen,
 the coordinates will be overridden so that the interface
-fits complelely within the screen.
+fits completely within the screen.
 This is why, in MAINMENU.gui, you need to reduce the interface
 width and height to something smaller than 640x480 before you move it around.
 
@@ -211,7 +211,7 @@ If 1, then the gadget will be visible, if 0 then it's invisible.
 
 I found ONE use for this but I'm sure I'm missing something.
 When you set a custom font, it sets all the labels to this font.
-Well if you set fontnumber to something differant than 0, then
+Well if you set fontnumber to something different than 0, then
 it will use the default TA font again.
 
 ### attribs
@@ -287,7 +287,7 @@ The following interactions have been discovered.
 - If a scrollbar and a listbox are in the same group,
   they will synchronize their scroll positions.
   When the listbox is scrolled the scrollbar knob will change position,
-  and when the srollbar buttons are pressed the listbox will scroll.
+  and when the scrollbar buttons are pressed the listbox will scroll.
   If a scrollbar is in the same group as another scrollbar
   they will also become synchronized.
 
@@ -314,12 +314,12 @@ simplify things greatly, since many have to be used in conjunction
 with each others.
 
 Many of these tags have default value of 0 or
-an empty text but in game, the value isnt 0 or the text is 
+an empty text but in game, the value isn't 0 or the text is 
 different. This is because for gadgets having Event name for
 the current interface, TA do some special checks or in this case
 it modify some variables value. 
 
-One last thing, some gadget are invisble in game but you KNOW
+One last thing, some gadget are invisible in game but you KNOW
 they're there and they should be visible. Things like buttons or
 labels. This is because TA checks for gadgets with some 
 specific Event name and make them invisible under some circumstances.
@@ -335,7 +335,7 @@ earlier. The special tags are :
 
 This is used to indicate the total number of
 gadgets in the interface but it's a bogus tag.
-It doesnt have any effect on the interface, that
+It doesn't have any effect on the interface, that
 I can see.
 
 ##### panel
@@ -367,7 +367,7 @@ when the interface opens.
 ##### Version
 This bit has to be added, after the common section.
 Put whatever value you want to, for the major, minor
-and revision. It doesnt matter.
+and revision. It doesn't matter.
 
 ```
 [VERSION]
@@ -614,7 +614,7 @@ the width and height. One with say a width of 16 and a height of 184
 will be a vertical scrollbar, where one with a width of 184 and a 
 height of 16 will be an horizontal scrollbar.
 
-With the height and witdth, you'll get the graphic for the orientation
+With the height and width, you'll get the graphic for the orientation
 you want but to make it fully operational, you need the right
 attribs value : 1 for horizontal and 2 for vertical.
 
@@ -622,10 +622,10 @@ attribs value : 1 for horizontal and 2 for vertical.
 
 ##### range
 
-This is the number of item the scroll bar contains. This isnt
+This is the number of item the scroll bar contains. This isn't
 important, because it seems TA will always change it for
 scrollbar that have Event name and have an associate,
-beside, the result inst visible.
+beside, the result isn't visible.
 
 ##### thick
 
@@ -640,7 +640,7 @@ do anything.
 ##### knobsize
 
 This, is obviously the size of the know on the scrollbar.
-This too is usualy changed by TA when the srollbar has an
+This too is usually changed by TA when the scrollbar has an
 associate.
 
 #### Examples
@@ -799,7 +799,7 @@ then the focus rectangle is invisible.
 ### Font Definition
 
 This sets the default font for labels for the whole interface.
-Sadly, I havent been able to change the font color or size yet,
+Sadly, I haven't been able to change the font color or size yet,
 so you're stuck with black colored fonts.
 
 #### Properties
