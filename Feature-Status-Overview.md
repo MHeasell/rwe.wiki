@@ -200,6 +200,8 @@ See [[Unit Tag Support]]
 - :x: cloaking
 - :x: transport loading / unloading
 - :x: air repair pad repair
+- :x: tracking (camera centers on and tracks a unit as it moves with 'T' or 'Ctrl-C')
+- :x: selection shortcuts (double-click unit(?), Ctrl-A, Ctrl-Z, Ctrl-C...)
 
 ### Features
 
