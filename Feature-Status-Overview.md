@@ -107,7 +107,7 @@ The [Projects](https://github.com/MHeasell/rwe/projects) section also contains m
 - :heavy_check_mark: left-click interface mode
 - :heavy_check_mark: right-click interface mode
 - :heavy_check_mark: animated cursors
-- :x: unit group assignment and recall
+- :x: unit group assignment and recall [#125](https://github.com/MHeasell/rwe/issues/125)
 
 ## Sound
 
