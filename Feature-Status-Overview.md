@@ -142,7 +142,7 @@ and we would like to scrap this and replace with a client/server model.
 - :wrench: victory conditions
   - "commander dies: game ends" is the hard-coded condition
   - no "victory" or "defeat" text display
-- :x: pausing
+- :x: pausing [#153](https://github.com/MHeasell/rwe/issues/153)
 - :x: respect game settings
 
 ## Debug Features
@@ -189,7 +189,7 @@ See [[Unit Tag Support]]
   - :x: resurrect order
   - :x: patrol order
   - :x: command-fire (d-gun) order
-  - :x: self-destruct order
+  - :x: self-destruct order [#132](https://github.com/MHeasell/rwe/issues/132)
 - :heavy_check_mark: factory build queue
 - :wrench: standing fire orders
   - :heavy_check_mark: hold fire
@@ -200,8 +200,10 @@ See [[Unit Tag Support]]
 - :x: cloaking
 - :x: transport loading / unloading
 - :x: air repair pad repair
-- :x: tracking (camera centers on and tracks a unit as it moves with 'T' or 'Ctrl-C')
-- :x: selection shortcuts (double-click unit(?), Ctrl-A, Ctrl-Z, Ctrl-C...)
+- :wrench: tracking (camera centers on and tracks a unit as it moves with 'T' or 'Ctrl-C')
+  - Ctrl-C and general tracking with groups implemented [#114](https://github.com/MHeasell/rwe/pull/114)
+  - tracking of projectiles (long range cannon, nukes) not implemented
+- :x: selection shortcuts (double-click unit(?), Ctrl-A, Ctrl-Z, Ctrl-C...) [Ctrl-Hotkey implementation Issue list](https://github.com/MHeasell/rwe/projects/3)
 
 ### Features
 
